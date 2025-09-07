@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>فروشگاه آلفا</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="brand">
+                <div class="logo"></div>
+                <div>
+                    <h1>فروشگاه آلفا</h1>
+                    <div style="color:var(--muted);font-size:13px;margin-top:4px">تجربه خرید مدرن و ساده</div>
+                </div>
+            </div>
+            <div class="controls">
+                <div class="search">
+                    <input id="search" placeholder="جستجو محصول، دسته یا برند..." autocomplete="off">
+                    <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        xmlns="http://www.w3.org/2000/svg" style="pointer-events:none">
+                        <path d="M21 21l-4.35-4.35" stroke="var(--muted)" stroke-width="1.6" stroke-linecap="round"
+                            stroke-linejoin="round"></path>
+                        <circle cx="11" cy="11" r="6" stroke="var(--muted)" stroke-width="1.6"></circle>
+                    </svg>
+                </div>
+                <div class="cart" id="cartToggle">
+                    <div style="font-family: style; font-size:18px;color:var(--muted) ">سبد خرید</div>
+                    <div class="count" id="cartCount">0</div>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <section class="products">
+                <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px">
+                    <h2 style="margin:0">محصولات تیم ما</h2>
+                    <div style="color:var(--muted);font-size:13px">نمایش 6 محصول</div>
+                </div>
+                <div class="grid" id="productsGrid">
+                    <article class="card" data-title="کیبورد مکانیکی OMID ALFA">
+                        <div class="thumb"><img src="asset/image/OIP (1).webp" alt="مک"></div>
+                        <div class="title">لپتاب مک </div>
+                        <div class="meta">ارسال رایگان | موجود در انبار</div>
+                        <div class="price-row">
+                            <div class="price">9000 افغانی</div>
+                            <button class="btn add">افزودن</button>
+                        </div>
+                    </article>
+                    <article class="card" data-title="فالور انیستاگرام">
+                        <div class="thumb"><img src="asset/image/1.jpg" alt="فالور"></div>
+                        <div class="title">فالور انیستاگرام</div>
+                        <div class="meta">سرعت بالا | قیمت مناسب</div>
+                        <div class="price-row">
+                            <div class="price">100 افغانی</div>
+                            <button class="btn add">افزودن</button>
+                        </div>
+                    </article>
+
+                    <article class="card" data-title="پکیج ممبر کانال">
+                        <div class="thumb"><img src="asset/image/OIP.webp" alt="سرویس"></div>
+                        <div class="title">پکیج ممبر کانال</div>
+                        <div class="meta">پشتیبانی 24/7 | قابل تمدید</div>
+                        <div class="price-row">
+                            <div class="price">80 افغانی</div>
+                            <button class="btn add">افزودن</button>
+                        </div>
+                    </article>
+                    <article class="card" data-title="تیک آبی انیستاگرام">
+                        <div class="thumb"><img src="asset/image/4.jpg" alt="پریمیوم"></div>
+                        <div class="title">تیک آبی انیستاگرام</div>
+                        <div class="meta">پشتیبانی 24/7 | قابل تمدید</div>
+                        <div class="price-row">
+                            <div class="price">700 افغانی</div>
+                            <button class="btn add">افزودن</button>
+                        </div>
+                    </article>
+
+                    <article class="card" data-title="طراحی لوگو حرفه‌ای">
+                        <div class="thumb"><img src="asset/image/OIP.jpeg" alt="لوگو"></div>
+                        <div class="title">طراحی لوگو حرفه‌ای</div>
+                        <div class="meta">تحویل 3 روزه | قابل سفارشی‌سازی</div>
+                        <div class="price-row">
+                            <div class="price">50 افغانی</div>
+                            <button class="btn add">افزودن</button>
+                        </div>
+                    </article>
+
+                    <article class="card" data-title="تم تاریک اختصاصی">
+                        <div class="thumb"><img src="asset/image/9.avif" alt="تم"></div>
+                        <div class="title">تم تاریک اختصاصی</div>
+                        <div class="meta">قابل نصب روی اندروید و iOS</div>
+                        <div class="price-row">
+                            <div class="price">70 افغانی</div>
+                            <button class="btn add">افزودن</button>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <aside class="sidebar" id="sidebar">
+                <h3 style="margin-top:0">سبد خرید</h3>
+                <div class="cart-list" id="cartList">
+                    <div class="cart-empty">سبد خرید خالی است — محصولات اضافه کنید</div>
+                </div>
+                <div class="but"><button>خرید</button></div>
+            </aside>
+
+        </main>
+        <footer>
+            طراحی شده توسط تیم آلفا
+        </footer>
+    </div>
+
+
+</body>
+<script src="script.js"></script>
+
+</html>
